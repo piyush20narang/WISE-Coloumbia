@@ -86,7 +86,7 @@
                     </p>
                 </div>
 
-                <!-- 3-Column Editorial Grid -->
+                <!-- 2x2 Editorial Grid -->
                 <div class="press-standalone-grid">
                     <!-- Article Card 1 -->
                     <article class="press-standalone-card">
@@ -158,6 +158,31 @@
                         </div>
                         <div class="press-standalone-footer">
                             <a href="https://themaneater.com/136648/news/wisdom-in-spirit-education-columbia-holds-chariot-festival-of-joy/" target="_blank" rel="noopener noreferrer" class="press-standalone-btn">
+                                <span>Read Full Story</span> <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 4 -->
+                    <article class="press-standalone-card">
+                        <div>
+                            <div class="press-standalone-top">
+                                <span class="cfoj-press-tag comomag-tag-light">
+                                    <i class="fas fa-book-open"></i> COMO Magazine
+                                </span>
+                                <span class="press-standalone-date">November 1, 2026</span>
+                            </div>
+                            <h3 class="press-standalone-title">
+                                <a href="https://comomag.com/2026/11/01/pulling-together-2/" target="_blank" rel="noopener noreferrer">
+                                    Pulling Together: A Chariot Festival Introduces WISE to Columbia
+                                </a>
+                            </h3>
+                            <blockquote class="press-standalone-quote">
+                                &ldquo;The chariot at Stephens Lake Park didn&rsquo;t move because of one person. It moved because dozens of people, many of them strangers, picked up the same rope.&rdquo;
+                            </blockquote>
+                        </div>
+                        <div class="press-standalone-footer">
+                            <a href="https://comomag.com/2026/11/01/pulling-together-2/" target="_blank" rel="noopener noreferrer" class="press-standalone-btn">
                                 <span>Read Full Story</span> <i class="fas fa-arrow-right"></i>
                             </a>
                         </div>
@@ -468,9 +493,11 @@
         }
         .press-standalone-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 28px;
             align-items: stretch;
+            max-width: 1120px;
+            margin: 0 auto;
         }
         .press-standalone-card {
             background: #FFFFFF;
@@ -522,6 +549,12 @@
             background: #FEF3C7;
             border: 1px solid #FCD34D;
             color: #B45309;
+            font-weight: 800;
+        }
+        .comomag-tag-light {
+            background: #EFF6FF;
+            border: 1px solid #BFDBFE;
+            color: #1E40AF;
             font-weight: 800;
         }
         .press-standalone-date {
